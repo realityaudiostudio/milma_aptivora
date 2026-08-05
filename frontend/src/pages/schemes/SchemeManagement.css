@@ -1,0 +1,500 @@
+.scheme-management-page {
+  min-height: 100vh;
+  padding: 1.25rem;
+  background: var(--surface-soft);
+  color: var(--text);
+}
+
+.scheme-management-shell {
+  max-width: 1500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.scheme-management-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.scheme-management-header__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+.scheme-management-eyebrow,
+.panel-eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.scheme-management-header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: var(--text);
+}
+
+.scheme-management-subtitle {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 760px;
+}
+
+.scheme-management-link {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.scheme-management-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.scheme-management-stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.scheme-management-stat-card span {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.scheme-management-stat-card strong {
+  font-size: 1.2rem;
+  color: var(--text);
+}
+
+.scheme-management-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 1rem;
+}
+
+.scheme-management-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.scheme-management-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.15rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.panel-heading h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.panel-badge {
+  display: inline-flex;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.farmer-profile-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.9rem;
+  background: var(--surface-soft);
+  margin-bottom: 1rem;
+}
+
+.farmer-profile-card h3 {
+  margin: 0.2rem 0;
+  color: var(--text);
+}
+
+.farmer-profile-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.farmer-profile-card__metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.split-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.split-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.split-panel__header h3 {
+  margin: 0;
+  color: var(--text);
+}
+
+.split-panel__header span {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.scheme-card,
+.admin-scheme-card {
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  padding: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  background: white;
+}
+
+.scheme-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.scheme-card__top h4 {
+  margin: 0;
+  color: var(--text);
+}
+
+.scheme-card__top p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.scheme-card__description,
+.scheme-card__summary {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.scheme-card__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.eligibility-pill {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.12);
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.application-form-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.application-form-preview span {
+  display: inline-flex;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.scheme-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.25rem;
+}
+
+.scheme-card__footer span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.scheme-action-button,
+.tiny-button {
+  border: none;
+  background: var(--primary);
+  color: white;
+  padding: 0.55rem 0.8rem;
+  border-radius: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.scheme-action-button.secondary,
+.tiny-button {
+  background: var(--surface-soft);
+  color: var(--primary);
+}
+
+.scheme-chip {
+  display: inline-flex;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.scheme-chip--Active { background: rgba(14, 165, 233, 0.1); color: #0284c7; }
+.scheme-chip--InReview { background: rgba(245, 158, 11, 0.1); color: #d97706; }
+.scheme-chip--Eligible { background: rgba(16, 185, 129, 0.1); color: #059669; }
+.scheme-chip--Approved { background: rgba(34, 197, 94, 0.1); color: #16a34a; }
+.scheme-chip--Draft { background: rgba(148, 163, 184, 0.1); color: #64748b; }
+.scheme-chip--Closed { background: rgba(239, 68, 68, 0.1); color: #dc2626; }
+
+.activity-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.activity-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.85rem 0.95rem;
+  border-radius: 0.8rem;
+  background: var(--surface-soft);
+}
+
+.activity-item strong {
+  color: var(--text);
+  display: block;
+}
+
+.activity-item p {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.activity-item span {
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.admin-actions-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.admin-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.application-list {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.application-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.6rem;
+}
+
+.application-row strong {
+  color: var(--text);
+}
+
+.application-row p {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.application-row__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.application-status {
+  display: inline-flex;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.12);
+  color: #d97706;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.empty-state {
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.7rem;
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.scheme-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: rgba(15, 23, 42, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.scheme-modal {
+  width: min(780px, 100%);
+  background: white;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.2);
+}
+
+.scheme-form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.scheme-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.scheme-form span {
+  font-size: 0.9rem;
+}
+
+.scheme-form input,
+.scheme-form select,
+.scheme-form textarea {
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface-soft);
+}
+
+.checkbox-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+@media (max-width: 1080px) {
+  .scheme-management-grid,
+  .split-grid {
+    grid-template-columns: 1fr;
+  }
+  .scheme-management-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .scheme-management-header {
+    flex-direction: column;
+  }
+  .scheme-management-header__actions {
+    width: 100%;
+    align-items: flex-start;
+  }
+  .scheme-management-stats,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .farmer-profile-card,
+  .scheme-card__footer,
+  .application-row,
+  .activity-item,
+  .scheme-card__meta,
+  .split-panel__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
